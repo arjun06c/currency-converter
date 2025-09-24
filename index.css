@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url("image/imgcur.avif") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  text-align: center;
+  min-width: 40vh;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+  background-color: rgba(255,255,255,0.8); 
+  color: #000; 
+}
+select,input{ width: 20vh;
+     height: 25px;
+      margin: 10px; 
+    border-radius: 30px; 
+}
+.content h1{ 
+    margin-bottom: 20px;
+        font-size: 30px;
+            font-weight: bold; 
+            color: blue;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+                
+ } 
+button{ 
+    width: 20vh; 
+    height: 30px; 
+    border-radius: 30px;
+     border: none; 
+     background-color:blue; 
+     color: white;
+      font-weight: bold; 
+      cursor: pointer;
+     } 
+input{ 
+    text-align: center;
+ } 
+ option{ 
+        text-align: center; 
+    }
